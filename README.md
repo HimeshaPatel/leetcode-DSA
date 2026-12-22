@@ -18,6 +18,7 @@
 ## Math
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/HimeshaPatel/leetcode-DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/HimeshaPatel/leetcode-DSA/tree/master/0268-missing-number) |
 ## Binary Search
 |  |
@@ -26,9 +27,14 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/HimeshaPatel/leetcode-DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/HimeshaPatel/leetcode-DSA/tree/master/0268-missing-number) |
 ## Sorting
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/HimeshaPatel/leetcode-DSA/tree/master/0268-missing-number) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/HimeshaPatel/leetcode-DSA/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
