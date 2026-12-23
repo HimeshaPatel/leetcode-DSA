@@ -7,6 +7,7 @@
 | ------- |
 | [0027-remove-element](https://github.com/HimeshaPatel/leetcode-DSA/tree/master/0027-remove-element) |
 | [0268-missing-number](https://github.com/HimeshaPatel/leetcode-DSA/tree/master/0268-missing-number) |
+| [0704-binary-search](https://github.com/HimeshaPatel/leetcode-DSA/tree/master/0704-binary-search) |
 ## Two Pointers
 |  |
 | ------- |
@@ -25,6 +26,7 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/HimeshaPatel/leetcode-DSA/tree/master/0268-missing-number) |
+| [0704-binary-search](https://github.com/HimeshaPatel/leetcode-DSA/tree/master/0704-binary-search) |
 ## Bit Manipulation
 |  |
 | ------- |
