@@ -75,4 +75,12 @@
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/HimeshaPatel/leetcode-DSA/tree/master/0912-sort-an-array) |
+## Linked List
+|  |
+| ------- |
+| [0707-design-linked-list](https://github.com/HimeshaPatel/leetcode-DSA/tree/master/0707-design-linked-list) |
+## Design
+|  |
+| ------- |
+| [0707-design-linked-list](https://github.com/HimeshaPatel/leetcode-DSA/tree/master/0707-design-linked-list) |
 <!---LeetCode Topics End-->
