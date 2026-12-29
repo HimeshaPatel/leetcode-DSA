@@ -13,6 +13,7 @@
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/HimeshaPatel/leetcode-DSA/tree/master/0027-remove-element) |
+| [0876-middle-of-the-linked-list](https://github.com/HimeshaPatel/leetcode-DSA/tree/master/0876-middle-of-the-linked-list) |
 ## Hash Table
 |  |
 | ------- |
@@ -79,6 +80,7 @@
 |  |
 | ------- |
 | [0707-design-linked-list](https://github.com/HimeshaPatel/leetcode-DSA/tree/master/0707-design-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/HimeshaPatel/leetcode-DSA/tree/master/0876-middle-of-the-linked-list) |
 ## Design
 |  |
 | ------- |
